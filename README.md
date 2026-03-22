@@ -1,3 +1,5 @@
+Note: this is a vibe-coded project, run at your own risk.
+
 # Google Contacts name normalizer
 
 A small **Go CLI** that connects to your Google account with OAuth2, lists contacts via the [Google People API](https://developers.google.com/people), and—only with your confirmation—**renames** contacts so the **entire display name** is **lowercase** and stored in a **single field**: `givenName` (first name). Structured fields such as family name, middle name, honorifics, phonetic names, and conflicting unstructured name text are cleared. **No other fields** (email, phone, notes, etc.) are modified.
