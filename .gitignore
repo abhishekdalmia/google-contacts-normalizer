@@ -1,0 +1,62 @@
+# --- OAuth / Google API (never commit real files; use credentials.example.json) ---
+credentials.json
+client_secret.json
+token.json
+client_secret*.json
+*-oauth-client.json
+application_default_credentials.json
+service-account*.json
+**/client_secret*.json
+
+# --- Environment & local config ---
+.env
+.env.*
+!.env.example
+*.local
+
+# --- Keys & certs ---
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa
+id_rsa.pub
+*.keystore
+
+# --- Go build / test ---
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+google-contacts
+google-contacts.exe
+*.test
+*.out
+coverage.out
+go.work
+go.work.sum
+
+# --- Module / vendor (uncomment if you vendor locally) ---
+# vendor/
+
+# --- Local caches ---
+.gocache/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Editors & IDEs (avoid committing machine-specific paths) ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Debug / dumps ---
+*.log
+*.tmp
+*.bak
